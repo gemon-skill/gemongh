@@ -6,6 +6,7 @@ import proofPoster from "@/assets/proof-poster.jpg.asset.json";
 import { courses, coursePriceGhs } from "@/lib/courses";
 import { CourseCover, Stars } from "@/components/site";
 import { BuyButton } from "@/components/buy-button";
+import { PromoVideo } from "@/components/promo-video";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -54,16 +55,7 @@ function Index() {
 
       <section id="proof" className="mx-auto max-w-7xl px-5 py-20">
         <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
-          <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-border bg-card shadow-glow">
-            <video
-              src={proofVideo.url}
-              poster={proofPoster.url}
-              controls
-              playsInline
-              preload="metadata"
-              className="absolute inset-0 h-full w-full object-contain"
-            />
-          </div>
+          <PromoVideo src={proofVideo.url} poster={proofPoster.url} />
           <div>
             <p className="font-mono text-xs uppercase tracking-widest text-primary">// Proof of results</p>
             <h2 className="mt-3 text-4xl font-bold">Real students. Real payouts.</h2>

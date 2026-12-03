@@ -1,3 +1,7 @@
+# Contact and homepage video
+- [x] Update contact email and remove Instagram and Snapchat.
+- [x] Autoplay the advertising video muted with only play/pause controls; verified on phone and desktop, with 40 tests passing.
+
 # Logo completion
 - [x] Finish and inspect the GEMON logo.
 - [x] Add the logo to the header and footer, and derive the favicon from the coin.
