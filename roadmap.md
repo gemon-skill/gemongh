@@ -1,8 +1,8 @@
 # Course 9 materials and purchase email
-- [ ] Download the supplied YouTube course (TfT6CLX73Gk); waiting on confirmation of permission to download, adapt, and distribute the creator's work.
-- [ ] Produce and visually inspect an approximately 50-page PDF based on the actual video; waiting on video permission.
-- [ ] Store course 9 video and PDF privately with verified-buyer access; waiting on authorized materials.
-- [ ] Email course 9 materials to the recorded payment email only after server-verified purchase, including bundle purchases; waiting on sender-domain setup and approval to use secure video download links because a three-hour video exceeds email attachment limits.
+- [ ] Obtain the permitted YouTube course (TfT6CLX73Gk); YouTube blocked the download here. Waiting on the owner's original video upload, not browser cookies.
+- [x] Produce and visually inspect a 50-page reading companion: original learning notes and the complete teaching transcript, clearly labeled as automatically transcribed. Fixed crowded glossary spacing; inspected all 50 rendered pages. Saved a Files copy pending private storage availability.
+- [ ] Store course 9 video and PDF privately with verified-buyer access; Lovable Cloud private bucket creation failed because its database was unavailable. Video upload is also outstanding; no paid material was published to a public CDN.
+- [ ] Email course 9 materials to the recorded payment email only after server-verified purchase, including bundle purchases; waiting on sender-domain setup and resolution of the 15 MB total email attachment limit. Owner requires attachments only and rejected download links; do not implement a link substitute.
 - [ ] Test verified purchase delivery and unauthorized access protection; waiting on materials and email setup.
 
 # Contact and homepage video
