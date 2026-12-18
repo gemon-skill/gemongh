@@ -1,3 +1,10 @@
+# Course 9 materials and purchase email
+- [ ] Download the supplied YouTube course (TfT6CLX73Gk); waiting on confirmation of permission to download, adapt, and distribute the creator's work.
+- [ ] Produce and visually inspect an approximately 50-page PDF based on the actual video; waiting on video permission.
+- [ ] Store course 9 video and PDF privately with verified-buyer access; waiting on authorized materials.
+- [ ] Email course 9 materials to the recorded payment email only after server-verified purchase, including bundle purchases; waiting on sender-domain setup and approval to use secure video download links because a three-hour video exceeds email attachment limits.
+- [ ] Test verified purchase delivery and unauthorized access protection; waiting on materials and email setup.
+
 # Contact and homepage video
 - [x] Update contact email and remove Instagram and Snapchat.
 - [x] Autoplay the advertising video muted with only play/pause controls; verified on phone and desktop, with 40 tests passing.
