@@ -27,6 +27,7 @@ export type Database = {
           status: string
           verified_at: string | null
         }
+        ComputedFields: never
         Insert: {
           amount: number
           checkout_token_hash: string
